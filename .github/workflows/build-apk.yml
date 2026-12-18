@@ -27,7 +27,7 @@ jobs:
           gradle-version: '8.7'
 
       - name: Build Debug APK
-        run: gradle assembleDebug
+        run: gradle assembleDebug -Pandroid.useAndroidX=true
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
